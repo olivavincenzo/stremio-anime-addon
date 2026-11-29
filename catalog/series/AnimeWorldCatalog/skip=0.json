@@ -1,6 +1,16 @@
 {
     "metas": [
         {
+            "id": "tt32639706",
+            "type": "series",
+            "name": "Ao no Hako 2 (ITA)",
+            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt32639706_Ep_8.jpg",
+            "description": "Nuovo episodio: Ep 8",
+            "posterShape": "poster",
+            "rating": "8.13",
+            "imdb_id": "tt32639706"
+        },
+        {
             "id": "tt49410334",
             "type": "series",
             "name": "Dreamland",
@@ -47,7 +57,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt41296506_Ep_10.jpg",
             "description": "Nuovo episodio: Ep 10",
             "posterShape": "poster",
-            "rating": "7.34",
+            "rating": "7.33",
             "imdb_id": "tt41296506"
         },
         {
@@ -137,7 +147,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt42727894_Ep_9.jpg",
             "description": "Nuovo episodio: Ep 9",
             "posterShape": "poster",
-            "rating": "7.53",
+            "rating": "7.55",
             "imdb_id": "tt42727894"
         },
         {
@@ -207,7 +217,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt39394153_Ep_5.jpg",
             "description": "Nuovo episodio: Ep 5",
             "posterShape": "poster",
-            "rating": "7.73",
+            "rating": "7.76",
             "imdb_id": "tt39394153"
         },
         {
@@ -241,14 +251,14 @@
             "imdb_id": "tt41295083"
         },
         {
-            "id": "tt0313042",
+            "id": "tt1865731",
             "type": "series",
             "name": "mons' Crest (ITA)",
-            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt0313042_Ep_5.jpg",
+            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt1865731_Ep_5.jpg",
             "description": "Nuovo episodio: Ep 5",
             "posterShape": "poster",
-            "rating": "6.54",
-            "imdb_id": "tt0313042"
+            "rating": "6.55",
+            "imdb_id": "tt1865731"
         },
         {
             "id": "tt41054228",
@@ -257,7 +267,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt41054228_Ep_5.jpg",
             "description": "Nuovo episodio: Ep 5",
             "posterShape": "poster",
-            "rating": "6.32",
+            "rating": "6.36",
             "imdb_id": "tt41054228"
         },
         {
@@ -279,16 +289,6 @@
             "posterShape": "poster",
             "rating": "8.30",
             "imdb_id": "tt2359704"
-        },
-        {
-            "id": "tt43613803",
-            "type": "series",
-            "name": "Fool Night (ITA)",
-            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt43613803_Ep_12.jpg",
-            "description": "Nuovo episodio: Ep 12",
-            "posterShape": "poster",
-            "rating": "7.26",
-            "imdb_id": "tt43613803"
         }
     ]
 }
