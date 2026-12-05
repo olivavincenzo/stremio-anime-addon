@@ -1,13 +1,33 @@
 {
     "metas": [
         {
+            "id": "tt9348716",
+            "type": "series",
+            "name": "Rilakkuma",
+            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt9348716_Ep_35.jpg",
+            "description": "Nuovo episodio: Ep 35",
+            "posterShape": "poster",
+            "rating": "6.08",
+            "imdb_id": "tt9348716"
+        },
+        {
+            "id": "tt45373165",
+            "type": "series",
+            "name": "Keroro Gunsou☆",
+            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt45373165_Ep_10.jpg",
+            "description": "Nuovo episodio: Ep 10",
+            "posterShape": "poster",
+            "rating": "6.44",
+            "imdb_id": "tt45373165"
+        },
+        {
             "id": "tt26743760",
             "type": "series",
             "name": "Kusuriya no Hitorigoto 3 (ITA)",
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt26743760_Ep_7.jpg",
             "description": "Nuovo episodio: Ep 7",
             "posterShape": "poster",
-            "rating": "8.45",
+            "rating": "8.47",
             "imdb_id": "tt26743760"
         },
         {
@@ -47,18 +67,18 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt43650454_Ep_9.jpg",
             "description": "Nuovo episodio: Ep 9",
             "posterShape": "poster",
-            "rating": "6.27",
+            "rating": "6.25",
             "imdb_id": "tt43650454"
         },
         {
-            "id": "tt1934342",
+            "id": "tt0083053",
             "type": "series",
             "name": "Mouse Cursor de Genjitsu wo Sousa Dekiru You ni Natta node, Onna no Ko wo Ippai Click Shimaasu",
-            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt1934342_Ep_7.jpg",
+            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt0083053_Ep_7.jpg",
             "description": "Nuovo episodio: Ep 7",
             "posterShape": "poster",
-            "rating": "5.91",
-            "imdb_id": "tt1934342"
+            "rating": "5.90",
+            "imdb_id": "tt0083053"
         },
         {
             "id": "tt51298251",
@@ -77,7 +97,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt41293320_Ep_22.jpg",
             "description": "Nuovo episodio: Ep 22",
             "posterShape": "poster",
-            "rating": "6.95",
+            "rating": "7.01",
             "imdb_id": "tt41293320"
         },
         {
@@ -97,7 +117,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt32344704_Ep_10.jpg",
             "description": "Nuovo episodio: Ep 10",
             "posterShape": "poster",
-            "rating": "7.28",
+            "rating": "7.26",
             "imdb_id": "tt32344704"
         },
         {
@@ -111,14 +131,14 @@
             "imdb_id": "tt41295083"
         },
         {
-            "id": "tt1865731",
+            "id": "tt0313042",
             "type": "series",
             "name": "mons' Crest (ITA)",
-            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt1865731_Ep_6.jpg",
+            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt0313042_Ep_6.jpg",
             "description": "Nuovo episodio: Ep 6",
             "posterShape": "poster",
             "rating": "6.61",
-            "imdb_id": "tt1865731"
+            "imdb_id": "tt0313042"
         },
         {
             "id": "tt41054228",
@@ -167,7 +187,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt33334216_Ep_23.jpg",
             "description": "Nuovo episodio: Ep 23",
             "posterShape": "poster",
-            "rating": "7.17",
+            "rating": "7.16",
             "imdb_id": "tt33334216"
         },
         {
@@ -177,7 +197,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt39123061_Ep_10.jpg",
             "description": "Nuovo episodio: Ep 10",
             "posterShape": "poster",
-            "rating": "8.51",
+            "rating": "8.53",
             "imdb_id": "tt39123061"
         },
         {
@@ -217,7 +237,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt28313387_Ep_9.jpg",
             "description": "Nuovo episodio: Ep 9",
             "posterShape": "poster",
-            "rating": "7.41",
+            "rating": "7.42",
             "imdb_id": "tt28313387"
         },
         {
@@ -319,26 +339,6 @@
             "posterShape": "poster",
             "rating": "5.40",
             "imdb_id": "tt41295113"
-        },
-        {
-            "id": "tt39240299",
-            "type": "series",
-            "name": "Mahou Shoujo Ikusei Keikaku: Restart",
-            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt39240299_Ep_9.jpg",
-            "description": "Nuovo episodio: Ep 9",
-            "posterShape": "poster",
-            "rating": "5.80",
-            "imdb_id": "tt39240299"
-        },
-        {
-            "id": "tt39390769",
-            "type": "series",
-            "name": "Dark Machine: The Animation",
-            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt39390769_Ep_8.jpg",
-            "description": "Nuovo episodio: Ep 8",
-            "posterShape": "poster",
-            "rating": "5.51",
-            "imdb_id": "tt39390769"
         }
     ]
 }
