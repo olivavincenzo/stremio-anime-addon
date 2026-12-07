@@ -1,6 +1,16 @@
 {
     "metas": [
         {
+            "id": "tt39047437",
+            "type": "series",
+            "name": "Meitantei Precure!",
+            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt39047437_Ep_44.jpg",
+            "description": "Nuovo episodio: Ep 44",
+            "posterShape": "poster",
+            "rating": "6.95",
+            "imdb_id": "tt39047437"
+        },
+        {
             "id": "kitsu:50996",
             "type": "series",
             "name": "Mahou no Shimai Lulutto Lilly Part 2",
@@ -16,7 +26,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt43650265_Ep_9.jpg",
             "description": "Nuovo episodio: Ep 9",
             "posterShape": "poster",
-            "rating": "6.87",
+            "rating": "6.89",
             "imdb_id": "tt43650265"
         },
         {
@@ -26,7 +36,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt35995459_Ep_10.jpg",
             "description": "Nuovo episodio: Ep 10",
             "posterShape": "poster",
-            "rating": "6.07",
+            "rating": "5.95",
             "imdb_id": "tt35995459"
         },
         {
@@ -36,7 +46,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt39395275_Ep_9.jpg",
             "description": "Nuovo episodio: Ep 9",
             "posterShape": "poster",
-            "rating": "8.02",
+            "rating": "7.99",
             "imdb_id": "tt39395275"
         },
         {
@@ -46,7 +56,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt31975847_Ep_11.jpg",
             "description": "Nuovo episodio: Ep 11",
             "posterShape": "poster",
-            "rating": "7.70",
+            "rating": "7.69",
             "imdb_id": "tt31975847"
         },
         {
@@ -56,7 +66,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt43691353_Ep_11.jpg",
             "description": "Nuovo episodio: Ep 11",
             "posterShape": "poster",
-            "rating": "7.96",
+            "rating": "7.97",
             "imdb_id": "tt43691353"
         },
         {
@@ -116,7 +126,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt3105422_Ep_9.jpg",
             "description": "Nuovo episodio: Ep 9",
             "posterShape": "poster",
-            "rating": "7.91",
+            "rating": "7.93",
             "imdb_id": "tt3105422"
         },
         {
@@ -126,7 +136,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt15792808_Ep_10.jpg",
             "description": "Nuovo episodio: Ep 10",
             "posterShape": "poster",
-            "rating": "8.46",
+            "rating": "8.42",
             "imdb_id": "tt15792808"
         },
         {
@@ -146,7 +156,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt32639706_Ep_9.jpg",
             "description": "Nuovo episodio: Ep 9",
             "posterShape": "poster",
-            "rating": "8.17",
+            "rating": "8.19",
             "imdb_id": "tt32639706"
         },
         {
@@ -176,7 +186,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt32766897_Ep_10.jpg",
             "description": "Nuovo episodio: Ep 10",
             "posterShape": "poster",
-            "rating": "8.02",
+            "rating": "8.03",
             "imdb_id": "tt32766897"
         },
         {
@@ -196,7 +206,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt43650242_Ep_9.jpg",
             "description": "Nuovo episodio: Ep 9",
             "posterShape": "poster",
-            "rating": "7.86",
+            "rating": "7.85",
             "imdb_id": "tt43650242"
         },
         {
@@ -216,7 +226,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt41296506_Ep_11.jpg",
             "description": "Nuovo episodio: Ep 11",
             "posterShape": "poster",
-            "rating": "7.29",
+            "rating": "7.28",
             "imdb_id": "tt41296506"
         },
         {
@@ -266,7 +276,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt33258199_Ep_11.jpg",
             "description": "Nuovo episodio: Ep 11",
             "posterShape": "poster",
-            "rating": "7.57",
+            "rating": "7.56",
             "imdb_id": "tt33258199"
         },
         {
@@ -276,7 +286,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt38939893_Ep_11.jpg",
             "description": "Nuovo episodio: Ep 11",
             "posterShape": "poster",
-            "rating": "7.77",
+            "rating": "7.76",
             "imdb_id": "tt38939893"
         },
         {
@@ -328,16 +338,6 @@
             "posterShape": "poster",
             "rating": "6.08",
             "imdb_id": "tt9348716"
-        },
-        {
-            "id": "tt45373165",
-            "type": "series",
-            "name": "Keroro Gunsou☆",
-            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt45373165_Ep_10.jpg",
-            "description": "Nuovo episodio: Ep 10",
-            "posterShape": "poster",
-            "rating": "6.44",
-            "imdb_id": "tt45373165"
         }
     ]
 }
