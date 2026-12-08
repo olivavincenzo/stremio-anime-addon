@@ -1,6 +1,26 @@
 {
     "metas": [
         {
+            "id": "tt43691365",
+            "type": "series",
+            "name": "Shiotaiou no Satou-san ga Ore ni dake Amai",
+            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt43691365_Ep_10.jpg",
+            "description": "Nuovo episodio: Ep 10",
+            "posterShape": "poster",
+            "rating": "6.70",
+            "imdb_id": "tt43691365"
+        },
+        {
+            "id": "tt13695606",
+            "type": "series",
+            "name": "Yi Nian Yong Heng: Wanjie Ji",
+            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt13695606_Ep_20.jpg",
+            "description": "Nuovo episodio: Ep 20",
+            "posterShape": "poster",
+            "rating": "8.11",
+            "imdb_id": "tt13695606"
+        },
+        {
             "id": "tt39181351",
             "type": "series",
             "name": "Psyren",
@@ -17,7 +37,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt43691383_Ep_10.jpg",
             "description": "Nuovo episodio: Ep 10",
             "posterShape": "poster",
-            "rating": "7.04",
+            "rating": "7.07",
             "imdb_id": "tt43691383"
         },
         {
@@ -86,7 +106,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt31975847_Ep_11.jpg",
             "description": "Nuovo episodio: Ep 11",
             "posterShape": "poster",
-            "rating": "7.73",
+            "rating": "7.70",
             "imdb_id": "tt31975847"
         },
         {
@@ -136,7 +156,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt41298100_Ep_10.jpg",
             "description": "Nuovo episodio: Ep 10",
             "posterShape": "poster",
-            "rating": "7.63",
+            "rating": "7.62",
             "imdb_id": "tt41298100"
         },
         {
@@ -176,7 +196,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt31131310_Ep_9.jpg",
             "description": "Nuovo episodio: Ep 9",
             "posterShape": "poster",
-            "rating": "7.87",
+            "rating": "7.89",
             "imdb_id": "tt31131310"
         },
         {
@@ -216,7 +236,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt32766897_Ep_10.jpg",
             "description": "Nuovo episodio: Ep 10",
             "posterShape": "poster",
-            "rating": "8.06",
+            "rating": "8.08",
             "imdb_id": "tt32766897"
         },
         {
@@ -256,7 +276,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt41296506_Ep_11.jpg",
             "description": "Nuovo episodio: Ep 11",
             "posterShape": "poster",
-            "rating": "7.28",
+            "rating": "7.27",
             "imdb_id": "tt41296506"
         },
         {
@@ -266,7 +286,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt7441658_Ep_10.jpg",
             "description": "Nuovo episodio: Ep 10",
             "posterShape": "poster",
-            "rating": "9.06",
+            "rating": "9.05",
             "imdb_id": "tt7441658"
         },
         {
@@ -318,26 +338,6 @@
             "posterShape": "poster",
             "rating": "7.76",
             "imdb_id": "tt38939893"
-        },
-        {
-            "id": "tt42727894",
-            "type": "series",
-            "name": "Romelia Senki",
-            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt42727894_Ep_10.jpg",
-            "description": "Nuovo episodio: Ep 10",
-            "posterShape": "poster",
-            "rating": "7.61",
-            "imdb_id": "tt42727894"
-        },
-        {
-            "id": "tt0131479",
-            "type": "series",
-            "name": "Case Closed (AG)",
-            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt0131479_Ep_1222.jpg",
-            "description": "Nuovo episodio: Ep 1222",
-            "posterShape": "poster",
-            "rating": "7.40",
-            "imdb_id": "tt0131479"
         }
     ]
 }
