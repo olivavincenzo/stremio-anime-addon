@@ -1,13 +1,163 @@
 {
     "metas": [
         {
+            "id": "tt28197251",
+            "type": "series",
+            "name": "Chao Neng Lifang: Chaofan Pian (ITA)",
+            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt28197251_Ep_7.jpg",
+            "description": "Nuovo episodio: Ep 7",
+            "posterShape": "poster",
+            "rating": "6.98",
+            "imdb_id": "tt28197251"
+        },
+        {
+            "id": "tt39240299",
+            "type": "series",
+            "name": "Mahou Shoujo Ikusei Keikaku: Restart",
+            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt39240299_Ep_10.jpg",
+            "description": "Nuovo episodio: Ep 10",
+            "posterShape": "poster",
+            "rating": "5.84",
+            "imdb_id": "tt39240299"
+        },
+        {
+            "id": "tt45831796",
+            "type": "series",
+            "name": "Hitozukiai ga Nigate na Miboujin no Yukionna-san to Noroi no Yubiwa",
+            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt45831796_Ep_8.jpg",
+            "description": "Nuovo episodio: Ep 8",
+            "posterShape": "poster",
+            "rating": "6.44",
+            "imdb_id": "tt45831796"
+        },
+        {
+            "id": "tt43650454",
+            "type": "series",
+            "name": "Kanojo no Tomodachi",
+            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt43650454_Ep_10.jpg",
+            "description": "Nuovo episodio: Ep 10",
+            "posterShape": "poster",
+            "rating": "6.24",
+            "imdb_id": "tt43650454"
+        },
+        {
+            "id": "tt43650323",
+            "type": "series",
+            "name": "Dark Summoner to Dekiteiru",
+            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt43650323_Ep_10.jpg",
+            "description": "Nuovo episodio: Ep 10",
+            "posterShape": "poster",
+            "rating": "6.81",
+            "imdb_id": "tt43650323"
+        },
+        {
+            "id": "tt0083053",
+            "type": "series",
+            "name": "Mouse Cursor de Genjitsu wo Sousa Dekiru You ni Natta node, Onna no Ko wo Ippai Click Shimaasu",
+            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt0083053_Ep_8.jpg",
+            "description": "Nuovo episodio: Ep 8",
+            "posterShape": "poster",
+            "rating": "5.88",
+            "imdb_id": "tt0083053"
+        },
+        {
+            "id": "tt51298251",
+            "type": "series",
+            "name": "Ghost Meets Gal!",
+            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt51298251_Ep_11.jpg",
+            "description": "Nuovo episodio: Ep 11",
+            "posterShape": "poster",
+            "rating": "5.74",
+            "imdb_id": "tt51298251"
+        },
+        {
+            "id": "tt42938834",
+            "type": "series",
+            "name": "Gensou Suikoden",
+            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt42938834_Ep_10.jpg",
+            "description": "Nuovo episodio: Ep 10",
+            "posterShape": "poster",
+            "rating": "6.06",
+            "imdb_id": "tt42938834"
+        },
+        {
+            "id": "tt39390769",
+            "type": "series",
+            "name": "Dark Machine: The Animation",
+            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt39390769_Ep_9.jpg",
+            "description": "Nuovo episodio: Ep 9",
+            "posterShape": "poster",
+            "rating": "5.51",
+            "imdb_id": "tt39390769"
+        },
+        {
+            "id": "tt41278592",
+            "type": "series",
+            "name": "Sora wa Akai Kawa no Hotori",
+            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt41278592_Ep_23.jpg",
+            "description": "Nuovo episodio: Ep 23",
+            "posterShape": "poster",
+            "rating": "5.66",
+            "imdb_id": "tt41278592"
+        },
+        {
+            "id": "tt41296544",
+            "type": "series",
+            "name": "Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku",
+            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt41296544_Ep_10.jpg",
+            "description": "Nuovo episodio: Ep 10",
+            "posterShape": "poster",
+            "rating": "7.59",
+            "imdb_id": "tt41296544"
+        },
+        {
+            "id": "tt35769369",
+            "type": "series",
+            "name": "Chitose-kun wa Ramune Bin no Naka Part 2",
+            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt35769369_Ep_9.jpg",
+            "description": "Nuovo episodio: Ep 9",
+            "posterShape": "poster",
+            "rating": "6.19",
+            "imdb_id": "tt35769369"
+        },
+        {
+            "id": "tt14924976",
+            "type": "series",
+            "name": "Waccha PriMagi!",
+            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt14924976_Ep_51.jpg",
+            "description": "Nuovo episodio: Ep 51",
+            "posterShape": "poster",
+            "rating": "4.53",
+            "imdb_id": "tt14924976"
+        },
+        {
+            "id": "tt43691412",
+            "type": "series",
+            "name": "Tsuihou sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka suru. Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?",
+            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt43691412_Ep_10.jpg",
+            "description": "Nuovo episodio: Ep 10",
+            "posterShape": "poster",
+            "rating": "7.14",
+            "imdb_id": "tt43691412"
+        },
+        {
+            "id": "tt43691391",
+            "type": "series",
+            "name": "Choujun! Choujou-senpai",
+            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt43691391_Ep_10.jpg",
+            "description": "Nuovo episodio: Ep 10",
+            "posterShape": "poster",
+            "rating": "6.44",
+            "imdb_id": "tt43691391"
+        },
+        {
             "id": "tt43691365",
             "type": "series",
             "name": "Shiotaiou no Satou-san ga Ore ni dake Amai",
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt43691365_Ep_10.jpg",
             "description": "Nuovo episodio: Ep 10",
             "posterShape": "poster",
-            "rating": "6.70",
+            "rating": "6.69",
             "imdb_id": "tt43691365"
         },
         {
@@ -27,7 +177,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt39181351_Ep_7.jpg",
             "description": "Nuovo episodio: Ep 7",
             "posterShape": "poster",
-            "rating": "7.20",
+            "rating": "7.18",
             "imdb_id": "tt39181351"
         },
         {
@@ -47,7 +197,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt43650300_Ep_10.jpg",
             "description": "Nuovo episodio: Ep 10",
             "posterShape": "poster",
-            "rating": "7.94",
+            "rating": "7.92",
             "imdb_id": "tt43650300"
         },
         {
@@ -57,7 +207,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt39047437_Ep_44.jpg",
             "description": "Nuovo episodio: Ep 44",
             "posterShape": "poster",
-            "rating": "6.95",
+            "rating": "6.86",
             "imdb_id": "tt39047437"
         },
         {
@@ -76,7 +226,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt43650265_Ep_9.jpg",
             "description": "Nuovo episodio: Ep 9",
             "posterShape": "poster",
-            "rating": "6.88",
+            "rating": "6.86",
             "imdb_id": "tt43650265"
         },
         {
@@ -106,7 +256,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt31975847_Ep_11.jpg",
             "description": "Nuovo episodio: Ep 11",
             "posterShape": "poster",
-            "rating": "7.70",
+            "rating": "7.72",
             "imdb_id": "tt31975847"
         },
         {
@@ -116,7 +266,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt43691353_Ep_11.jpg",
             "description": "Nuovo episodio: Ep 11",
             "posterShape": "poster",
-            "rating": "7.96",
+            "rating": "7.98",
             "imdb_id": "tt43691353"
         },
         {
@@ -126,7 +276,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt43691418_Ep_10.jpg",
             "description": "Nuovo episodio: Ep 10",
             "posterShape": "poster",
-            "rating": "7.03",
+            "rating": "7.01",
             "imdb_id": "tt43691418"
         },
         {
@@ -186,7 +336,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt15792808_Ep_10.jpg",
             "description": "Nuovo episodio: Ep 10",
             "posterShape": "poster",
-            "rating": "8.41",
+            "rating": "8.36",
             "imdb_id": "tt15792808"
         },
         {
@@ -206,7 +356,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt32639706_Ep_9.jpg",
             "description": "Nuovo episodio: Ep 9",
             "posterShape": "poster",
-            "rating": "8.19",
+            "rating": "8.18",
             "imdb_id": "tt32639706"
         },
         {
@@ -218,126 +368,6 @@
             "posterShape": "poster",
             "rating": "6.28",
             "imdb_id": "tt49410334"
-        },
-        {
-            "id": "tt43650419",
-            "type": "series",
-            "name": "Kashita Maryoku wa \"Revo Barai\" de Kyousei Choushuu",
-            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt43650419_Ep_10.jpg",
-            "description": "Nuovo episodio: Ep 10",
-            "posterShape": "poster",
-            "rating": "7.20",
-            "imdb_id": "tt43650419"
-        },
-        {
-            "id": "tt32766897",
-            "type": "series",
-            "name": "Ranma ½ (2024) 3 (ITA)",
-            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt32766897_Ep_10.jpg",
-            "description": "Nuovo episodio: Ep 10",
-            "posterShape": "poster",
-            "rating": "8.08",
-            "imdb_id": "tt32766897"
-        },
-        {
-            "id": "tt48391033",
-            "type": "series",
-            "name": "Kyoufu Collector",
-            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt48391033_Ep_9.jpg",
-            "description": "Nuovo episodio: Ep 9",
-            "posterShape": "poster",
-            "rating": "5.60",
-            "imdb_id": "tt48391033"
-        },
-        {
-            "id": "tt43650242",
-            "type": "series",
-            "name": "Seitokai ni mo Ana wa Aru!",
-            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt43650242_Ep_9.jpg",
-            "description": "Nuovo episodio: Ep 9",
-            "posterShape": "poster",
-            "rating": "7.85",
-            "imdb_id": "tt43650242"
-        },
-        {
-            "id": "tt16409202",
-            "type": "series",
-            "name": "Da Wang Rao Ming 3",
-            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt16409202_Ep_9.jpg",
-            "description": "Nuovo episodio: Ep 9",
-            "posterShape": "poster",
-            "rating": "7.42",
-            "imdb_id": "tt16409202"
-        },
-        {
-            "id": "tt41296506",
-            "type": "series",
-            "name": "Magical★Explorer",
-            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt41296506_Ep_11.jpg",
-            "description": "Nuovo episodio: Ep 11",
-            "posterShape": "poster",
-            "rating": "7.27",
-            "imdb_id": "tt41296506"
-        },
-        {
-            "id": "tt7441658",
-            "type": "series",
-            "name": "Black Clover 2",
-            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt7441658_Ep_10.jpg",
-            "description": "Nuovo episodio: Ep 10",
-            "posterShape": "poster",
-            "rating": "9.05",
-            "imdb_id": "tt7441658"
-        },
-        {
-            "id": "tt42487863",
-            "type": "series",
-            "name": "Vertex Force",
-            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt42487863_Ep_10.jpg",
-            "description": "Nuovo episodio: Ep 10",
-            "posterShape": "poster",
-            "rating": "6.24",
-            "imdb_id": "tt42487863"
-        },
-        {
-            "id": "tt44757191",
-            "type": "series",
-            "name": "Marronnier Oukoku no Shichinin no Kishi (ITA)",
-            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt44757191_Ep_10.jpg",
-            "description": "Nuovo episodio: Ep 10",
-            "posterShape": "poster",
-            "rating": "6.75",
-            "imdb_id": "tt44757191"
-        },
-        {
-            "id": "tt43691424",
-            "type": "series",
-            "name": "#Zombie Sagashitemasu",
-            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt43691424_Ep_9.jpg",
-            "description": "Nuovo episodio: Ep 9",
-            "posterShape": "poster",
-            "rating": "6.79",
-            "imdb_id": "tt43691424"
-        },
-        {
-            "id": "tt33258199",
-            "type": "series",
-            "name": "Yasei no Last Boss ga Arawareta! 2",
-            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt33258199_Ep_11.jpg",
-            "description": "Nuovo episodio: Ep 11",
-            "posterShape": "poster",
-            "rating": "7.56",
-            "imdb_id": "tt33258199"
-        },
-        {
-            "id": "tt38939893",
-            "type": "series",
-            "name": "Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu",
-            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt38939893_Ep_11.jpg",
-            "description": "Nuovo episodio: Ep 11",
-            "posterShape": "poster",
-            "rating": "7.76",
-            "imdb_id": "tt38939893"
         }
     ]
 }
