@@ -1,6 +1,16 @@
 {
     "metas": [
         {
+            "id": "tt36836504",
+            "type": "series",
+            "name": "Kun Tun Tianxia Zhi Zhang Men Guilai (ITA)",
+            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt36836504_Ep_8.jpg",
+            "description": "Nuovo episodio: Ep 8",
+            "posterShape": "poster",
+            "rating": "6.75",
+            "imdb_id": "tt36836504"
+        },
+        {
             "id": "tt28313387",
             "type": "series",
             "name": "Kikansha no Mahou wa Tokubetsu desu 2",
@@ -17,7 +27,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt15483602_Ep_12.jpg",
             "description": "Nuovo episodio: Ep 12",
             "posterShape": "poster",
-            "rating": "7.92",
+            "rating": "7.91",
             "imdb_id": "tt15483602"
         },
         {
@@ -117,7 +127,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt11481536_Ep_1.jpg",
             "description": "Nuovo episodio: Ep 1",
             "posterShape": "poster",
-            "rating": "5.26",
+            "rating": "5.17",
             "imdb_id": "tt11481536"
         },
         {
@@ -197,7 +207,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt43691412_Ep_11.jpg",
             "description": "Nuovo episodio: Ep 11",
             "posterShape": "poster",
-            "rating": "7.11",
+            "rating": "7.10",
             "imdb_id": "tt43691412"
         },
         {
@@ -227,7 +237,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt41296544_Ep_11.jpg",
             "description": "Nuovo episodio: Ep 11",
             "posterShape": "poster",
-            "rating": "7.52",
+            "rating": "7.53",
             "imdb_id": "tt41296544"
         },
         {
@@ -257,7 +267,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt36986811_Ep_11.jpg",
             "description": "Nuovo episodio: Ep 11",
             "posterShape": "poster",
-            "rating": "5.63",
+            "rating": "5.64",
             "imdb_id": "tt36986811"
         },
         {
@@ -267,7 +277,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt43691383_Ep_11.jpg",
             "description": "Nuovo episodio: Ep 11",
             "posterShape": "poster",
-            "rating": "7.08",
+            "rating": "7.07",
             "imdb_id": "tt43691383"
         },
         {
@@ -388,16 +398,6 @@
             "posterShape": "poster",
             "rating": "6.02",
             "imdb_id": "tt35995459"
-        },
-        {
-            "id": "tt43691315",
-            "type": "series",
-            "name": "Kanata kara",
-            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt43691315_Ep_11.jpg",
-            "description": "Nuovo episodio: Ep 11",
-            "posterShape": "poster",
-            "rating": "6.15",
-            "imdb_id": "tt43691315"
         }
     ]
 }
