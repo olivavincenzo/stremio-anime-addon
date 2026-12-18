@@ -1,6 +1,76 @@
 {
     "metas": [
         {
+            "id": "tt41293320",
+            "type": "series",
+            "name": "Uchi no Otouto-domo ga Sumimasen",
+            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt41293320_Ep_24.jpg",
+            "description": "Nuovo episodio: Ep 24",
+            "posterShape": "poster",
+            "rating": "7.15",
+            "imdb_id": "tt41293320"
+        },
+        {
+            "id": "tt39394153",
+            "type": "series",
+            "name": "Hotaru no Yomeiri (ITA)",
+            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt39394153_Ep_8.jpg",
+            "description": "Nuovo episodio: Ep 8",
+            "posterShape": "poster",
+            "rating": "7.86",
+            "imdb_id": "tt39394153"
+        },
+        {
+            "id": "tt32344704",
+            "type": "series",
+            "name": "Tougen Anki: Nikko Kegon no Taki-hen",
+            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt32344704_Ep_12.jpg",
+            "description": "Nuovo episodio: Ep 12",
+            "posterShape": "poster",
+            "rating": "7.33",
+            "imdb_id": "tt32344704"
+        },
+        {
+            "id": "tt26743760",
+            "type": "series",
+            "name": "Kusuriya no Hitorigoto 3 (ITA)",
+            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt26743760_Ep_9.jpg",
+            "description": "Nuovo episodio: Ep 9",
+            "posterShape": "poster",
+            "rating": "8.38",
+            "imdb_id": "tt26743760"
+        },
+        {
+            "id": "tt41295083",
+            "type": "series",
+            "name": "Toaru Anbu no Item",
+            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt41295083_Ep_10.jpg",
+            "description": "Nuovo episodio: Ep 10",
+            "posterShape": "poster",
+            "rating": "6.43",
+            "imdb_id": "tt41295083"
+        },
+        {
+            "id": "tt0313042",
+            "type": "series",
+            "name": "mons' Crest (ITA)",
+            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt0313042_Ep_8.jpg",
+            "description": "Nuovo episodio: Ep 8",
+            "posterShape": "poster",
+            "rating": "6.61",
+            "imdb_id": "tt0313042"
+        },
+        {
+            "id": "tt41054228",
+            "type": "series",
+            "name": "Demons' Crest",
+            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt41054228_Ep_8.jpg",
+            "description": "Nuovo episodio: Ep 8",
+            "posterShape": "poster",
+            "rating": "6.41",
+            "imdb_id": "tt41054228"
+        },
+        {
             "id": "tt25531288",
             "type": "series",
             "name": "Hyouken no Majutsushi ga Sekai wo Suberu 2",
@@ -27,7 +97,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt39123061_Ep_12.jpg",
             "description": "Nuovo episodio: Ep 12",
             "posterShape": "poster",
-            "rating": "8.56",
+            "rating": "8.53",
             "imdb_id": "tt39123061"
         },
         {
@@ -127,7 +197,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt13884052_Ep_11.jpg",
             "description": "Nuovo episodio: Ep 11",
             "posterShape": "poster",
-            "rating": "7.15",
+            "rating": "7.13",
             "imdb_id": "tt13884052"
         },
         {
@@ -147,7 +217,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt43691408_Ep_11.jpg",
             "description": "Nuovo episodio: Ep 11",
             "posterShape": "poster",
-            "rating": "7.30",
+            "rating": "7.31",
             "imdb_id": "tt43691408"
         },
         {
@@ -237,7 +307,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt43650454_Ep_11.jpg",
             "description": "Nuovo episodio: Ep 11",
             "posterShape": "poster",
-            "rating": "6.24",
+            "rating": "6.23",
             "imdb_id": "tt43650454"
         },
         {
@@ -257,7 +327,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt35769369_Ep_10.jpg",
             "description": "Nuovo episodio: Ep 10",
             "posterShape": "poster",
-            "rating": "6.23",
+            "rating": "6.24",
             "imdb_id": "tt35769369"
         },
         {
@@ -299,96 +369,6 @@
             "posterShape": "poster",
             "rating": "6.84",
             "imdb_id": "tt6342474"
-        },
-        {
-            "id": "tt36986811",
-            "type": "series",
-            "name": "Kizu darake Seijo yori Houfuku wo Komete 2",
-            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt36986811_Ep_11.jpg",
-            "description": "Nuovo episodio: Ep 11",
-            "posterShape": "poster",
-            "rating": "5.63",
-            "imdb_id": "tt36986811"
-        },
-        {
-            "id": "tt43691383",
-            "type": "series",
-            "name": "Tensei Goblin dakedo Shitsumon Aru?",
-            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt43691383_Ep_11.jpg",
-            "description": "Nuovo episodio: Ep 11",
-            "posterShape": "poster",
-            "rating": "7.05",
-            "imdb_id": "tt43691383"
-        },
-        {
-            "id": "tt39181351",
-            "type": "series",
-            "name": "Psyren",
-            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt39181351_Ep_8.jpg",
-            "description": "Nuovo episodio: Ep 8",
-            "posterShape": "poster",
-            "rating": "7.14",
-            "imdb_id": "tt39181351"
-        },
-        {
-            "id": "tt43650300",
-            "type": "series",
-            "name": "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu.",
-            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt43650300_Ep_11.jpg",
-            "description": "Nuovo episodio: Ep 11",
-            "posterShape": "poster",
-            "rating": "8.02",
-            "imdb_id": "tt43650300"
-        },
-        {
-            "id": "tt39047437",
-            "type": "series",
-            "name": "Meitantei Precure!",
-            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt39047437_Ep_45.jpg",
-            "description": "Nuovo episodio: Ep 45",
-            "posterShape": "poster",
-            "rating": "6.86",
-            "imdb_id": "tt39047437"
-        },
-        {
-            "id": "tt1847937",
-            "type": "series",
-            "name": "DemVAMPS",
-            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt1847937_Ep_1.jpg",
-            "description": "Nuovo episodio: Ep 1",
-            "posterShape": "poster",
-            "rating": "5.87",
-            "imdb_id": "tt1847937"
-        },
-        {
-            "id": "tt41298100",
-            "type": "series",
-            "name": "Mezametara Saikyou Soubi to Uchuusenmochi Datta node, Ikkodate Mezashite Youhei toshite Jiyuu ni Ikitai",
-            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt41298100_Ep_11.jpg",
-            "description": "Nuovo episodio: Ep 11",
-            "posterShape": "poster",
-            "rating": "7.60",
-            "imdb_id": "tt41298100"
-        },
-        {
-            "id": "tt31975847",
-            "type": "series",
-            "name": "Tensei Kizoku, Kantei Skill de Nariagaru 3",
-            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt31975847_Ep_12.jpg",
-            "description": "Nuovo episodio: Ep 12",
-            "posterShape": "poster",
-            "rating": "7.79",
-            "imdb_id": "tt31975847"
-        },
-        {
-            "id": "tt43650265",
-            "type": "series",
-            "name": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
-            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt43650265_Ep_10.jpg",
-            "description": "Nuovo episodio: Ep 10",
-            "posterShape": "poster",
-            "rating": "6.87",
-            "imdb_id": "tt43650265"
         }
     ]
 }
