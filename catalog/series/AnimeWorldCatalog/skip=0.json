@@ -1,13 +1,33 @@
 {
     "metas": [
         {
+            "id": "tt9348716",
+            "type": "series",
+            "name": "Rilakkuma",
+            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt9348716_Ep_37.jpg",
+            "description": "Nuovo episodio: Ep 37",
+            "posterShape": "poster",
+            "rating": "6.08",
+            "imdb_id": "tt9348716"
+        },
+        {
+            "id": "tt45373165",
+            "type": "series",
+            "name": "Keroro Gunsou☆",
+            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt45373165_Ep_12.jpg",
+            "description": "Nuovo episodio: Ep 12",
+            "posterShape": "poster",
+            "rating": "6.44",
+            "imdb_id": "tt45373165"
+        },
+        {
             "id": "tt11448214",
             "type": "series",
             "name": "Kanojo, Okarishimasu 5 (ITA)",
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt11448214_Ep_12.jpg",
             "description": "Nuovo episodio: Ep 12",
             "posterShape": "poster",
-            "rating": "4.90",
+            "rating": "5.17",
             "imdb_id": "tt11448214"
         },
         {
@@ -17,7 +37,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt37532599_Ep_1.jpg",
             "description": "Nuovo episodio: Ep 1",
             "posterShape": "poster",
-            "rating": "4.25",
+            "rating": "4.60",
             "imdb_id": "tt37532599"
         },
         {
@@ -27,7 +47,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt36986811_Ep_12.jpg",
             "description": "Nuovo episodio: Ep 12",
             "posterShape": "poster",
-            "rating": "5.65",
+            "rating": "5.66",
             "imdb_id": "tt36986811"
         },
         {
@@ -47,7 +67,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt41293320_Ep_24.jpg",
             "description": "Nuovo episodio: Ep 24",
             "posterShape": "poster",
-            "rating": "7.14",
+            "rating": "7.13",
             "imdb_id": "tt41293320"
         },
         {
@@ -57,7 +77,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt39394153_Ep_8.jpg",
             "description": "Nuovo episodio: Ep 8",
             "posterShape": "poster",
-            "rating": "7.86",
+            "rating": "7.88",
             "imdb_id": "tt39394153"
         },
         {
@@ -77,7 +97,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt26743760_Ep_9.jpg",
             "description": "Nuovo episodio: Ep 9",
             "posterShape": "poster",
-            "rating": "8.39",
+            "rating": "8.42",
             "imdb_id": "tt26743760"
         },
         {
@@ -97,7 +117,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt0313042_Ep_8.jpg",
             "description": "Nuovo episodio: Ep 8",
             "posterShape": "poster",
-            "rating": "6.55",
+            "rating": "6.48",
             "imdb_id": "tt0313042"
         },
         {
@@ -277,7 +297,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt11481536_Ep_1.jpg",
             "description": "Nuovo episodio: Ep 1",
             "posterShape": "poster",
-            "rating": "5.21",
+            "rating": "5.22",
             "imdb_id": "tt11481536"
         },
         {
@@ -339,26 +359,6 @@
             "posterShape": "poster",
             "rating": "6.50",
             "imdb_id": "tt43691391"
-        },
-        {
-            "id": "tt43650454",
-            "type": "series",
-            "name": "Kanojo no Tomodachi",
-            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt43650454_Ep_11.jpg",
-            "description": "Nuovo episodio: Ep 11",
-            "posterShape": "poster",
-            "rating": "6.23",
-            "imdb_id": "tt43650454"
-        },
-        {
-            "id": "tt43691412",
-            "type": "series",
-            "name": "Tsuihou sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka suru. Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?",
-            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt43691412_Ep_11.jpg",
-            "description": "Nuovo episodio: Ep 11",
-            "posterShape": "poster",
-            "rating": "7.09",
-            "imdb_id": "tt43691412"
         }
     ]
 }
