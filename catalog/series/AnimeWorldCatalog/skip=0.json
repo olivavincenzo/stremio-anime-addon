@@ -1,13 +1,73 @@
 {
     "metas": [
         {
+            "id": "tt32344704",
+            "type": "series",
+            "name": "Tougen Anki: Nikko Kegon no Taki-hen (ITA)",
+            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt32344704_Ep_4.jpg",
+            "description": "Nuovo episodio: Ep 4",
+            "posterShape": "poster",
+            "rating": "7.67",
+            "imdb_id": "tt32344704"
+        },
+        {
+            "id": "tt52995637",
+            "type": "series",
+            "name": "Huowang",
+            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt52995637_Ep_3.jpg",
+            "description": "Nuovo episodio: Ep 3",
+            "posterShape": "poster",
+            "rating": "5.50",
+            "imdb_id": "tt52995637"
+        },
+        {
+            "id": "tt3105422",
+            "type": "series",
+            "name": "Diamond no Ace: Act II 2 Part 2",
+            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt3105422_Ep_11.jpg",
+            "description": "Nuovo episodio: Ep 11",
+            "posterShape": "poster",
+            "rating": "7.86",
+            "imdb_id": "tt3105422"
+        },
+        {
+            "id": "tt15792808",
+            "type": "series",
+            "name": "Aoashi 2",
+            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt15792808_Ep_12.jpg",
+            "description": "Nuovo episodio: Ep 12",
+            "posterShape": "poster",
+            "rating": "8.39",
+            "imdb_id": "tt15792808"
+        },
+        {
+            "id": "tt31131310",
+            "type": "series",
+            "name": "Yozakura-san Chi no Daisakusen 2 Part 2",
+            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt31131310_Ep_11.jpg",
+            "description": "Nuovo episodio: Ep 11",
+            "posterShape": "poster",
+            "rating": "7.76",
+            "imdb_id": "tt31131310"
+        },
+        {
+            "id": "tt32639706",
+            "type": "series",
+            "name": "Ao no Hako 2 (ITA)",
+            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt32639706_Ep_11.jpg",
+            "description": "Nuovo episodio: Ep 11",
+            "posterShape": "poster",
+            "rating": "7.84",
+            "imdb_id": "tt32639706"
+        },
+        {
             "id": "tt43650242",
             "type": "series",
             "name": "Seitokai ni mo Ana wa Aru!",
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt43650242_Ep_11.jpg",
             "description": "Nuovo episodio: Ep 11",
             "posterShape": "poster",
-            "rating": "7.87",
+            "rating": "7.88",
             "imdb_id": "tt43650242"
         },
         {
@@ -27,7 +87,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt43650419_Ep_12.jpg",
             "description": "Nuovo episodio: Ep 12",
             "posterShape": "poster",
-            "rating": "7.14",
+            "rating": "7.15",
             "imdb_id": "tt43650419"
         },
         {
@@ -57,7 +117,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt41296506_Ep_13.jpg",
             "description": "Nuovo episodio: Ep 13",
             "posterShape": "poster",
-            "rating": "7.23",
+            "rating": "7.22",
             "imdb_id": "tt41296506"
         },
         {
@@ -207,7 +267,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt36986811_Ep_12.jpg",
             "description": "Nuovo episodio: Ep 12",
             "posterShape": "poster",
-            "rating": "5.80",
+            "rating": "5.81",
             "imdb_id": "tt36986811"
         },
         {
@@ -227,7 +287,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt41293320_Ep_24.jpg",
             "description": "Nuovo episodio: Ep 24",
             "posterShape": "poster",
-            "rating": "7.16",
+            "rating": "7.15",
             "imdb_id": "tt41293320"
         },
         {
@@ -237,88 +297,8 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt39394153_Ep_8.jpg",
             "description": "Nuovo episodio: Ep 8",
             "posterShape": "poster",
-            "rating": "7.75",
+            "rating": "7.77",
             "imdb_id": "tt39394153"
-        },
-        {
-            "id": "tt32344704",
-            "type": "series",
-            "name": "Tougen Anki: Nikko Kegon no Taki-hen",
-            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt32344704_Ep_12.jpg",
-            "description": "Nuovo episodio: Ep 12",
-            "posterShape": "poster",
-            "rating": "7.37",
-            "imdb_id": "tt32344704"
-        },
-        {
-            "id": "tt26743760",
-            "type": "series",
-            "name": "Kusuriya no Hitorigoto 3 (ITA)",
-            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt26743760_Ep_9.jpg",
-            "description": "Nuovo episodio: Ep 9",
-            "posterShape": "poster",
-            "rating": "8.48",
-            "imdb_id": "tt26743760"
-        },
-        {
-            "id": "tt41295083",
-            "type": "series",
-            "name": "Toaru Anbu no Item",
-            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt41295083_Ep_10.jpg",
-            "description": "Nuovo episodio: Ep 10",
-            "posterShape": "poster",
-            "rating": "6.44",
-            "imdb_id": "tt41295083"
-        },
-        {
-            "id": "tt0313042",
-            "type": "series",
-            "name": "mons' Crest (ITA)",
-            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt0313042_Ep_8.jpg",
-            "description": "Nuovo episodio: Ep 8",
-            "posterShape": "poster",
-            "rating": "6.48",
-            "imdb_id": "tt0313042"
-        },
-        {
-            "id": "tt41054228",
-            "type": "series",
-            "name": "Demons' Crest",
-            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt41054228_Ep_8.jpg",
-            "description": "Nuovo episodio: Ep 8",
-            "posterShape": "poster",
-            "rating": "6.40",
-            "imdb_id": "tt41054228"
-        },
-        {
-            "id": "tt25531288",
-            "type": "series",
-            "name": "Hyouken no Majutsushi ga Sekai wo Suberu 2",
-            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt25531288_Ep_11.jpg",
-            "description": "Nuovo episodio: Ep 11",
-            "posterShape": "poster",
-            "rating": "6.69",
-            "imdb_id": "tt25531288"
-        },
-        {
-            "id": "tt33334216",
-            "type": "series",
-            "name": "Tsuihou sareta Tensei Juukishi wa Game Chishiki de Musou suru",
-            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt33334216_Ep_25.jpg",
-            "description": "Nuovo episodio: Ep 25",
-            "posterShape": "poster",
-            "rating": "7.15",
-            "imdb_id": "tt33334216"
-        },
-        {
-            "id": "tt39123061",
-            "type": "series",
-            "name": "Koori no Jouheki 2 (ITA)",
-            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt39123061_Ep_12.jpg",
-            "description": "Nuovo episodio: Ep 12",
-            "posterShape": "poster",
-            "rating": "8.55",
-            "imdb_id": "tt39123061"
         }
     ]
 }
