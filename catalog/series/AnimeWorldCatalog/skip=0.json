@@ -1,6 +1,16 @@
 {
     "metas": [
         {
+            "id": "tt39047437",
+            "type": "series",
+            "name": "Meitantei Precure!",
+            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt39047437_Ep_46.jpg",
+            "description": "Nuovo episodio: Ep 46",
+            "posterShape": "poster",
+            "rating": "6.86",
+            "imdb_id": "tt39047437"
+        },
+        {
             "id": "tt39395275",
             "type": "series",
             "name": "Dragon Ball Super: Beerus",
@@ -46,7 +56,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt43691394_Ep_12.jpg",
             "description": "Nuovo episodio: Ep 12",
             "posterShape": "poster",
-            "rating": "6.72",
+            "rating": "6.66",
             "imdb_id": "tt43691394"
         },
         {
@@ -66,7 +76,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt43650265_Ep_11.jpg",
             "description": "Nuovo episodio: Ep 11",
             "posterShape": "poster",
-            "rating": "6.88",
+            "rating": "6.89",
             "imdb_id": "tt43650265"
         },
         {
@@ -86,7 +96,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt43691343_Ep_12.jpg",
             "description": "Nuovo episodio: Ep 12",
             "posterShape": "poster",
-            "rating": "6.04",
+            "rating": "5.96",
             "imdb_id": "tt43691343"
         },
         {
@@ -96,7 +106,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt32344704_Ep_4.jpg",
             "description": "Nuovo episodio: Ep 4",
             "posterShape": "poster",
-            "rating": "7.73",
+            "rating": "7.79",
             "imdb_id": "tt32344704"
         },
         {
@@ -106,7 +116,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt52995637_Ep_3.jpg",
             "description": "Nuovo episodio: Ep 3",
             "posterShape": "poster",
-            "rating": "5.58",
+            "rating": "5.68",
             "imdb_id": "tt52995637"
         },
         {
@@ -126,7 +136,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt15792808_Ep_12.jpg",
             "description": "Nuovo episodio: Ep 12",
             "posterShape": "poster",
-            "rating": "8.50",
+            "rating": "8.49",
             "imdb_id": "tt15792808"
         },
         {
@@ -166,7 +176,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt49410334_Ep_10.jpg",
             "description": "Nuovo episodio: Ep 10",
             "posterShape": "poster",
-            "rating": "6.27",
+            "rating": "6.26",
             "imdb_id": "tt49410334"
         },
         {
@@ -296,7 +306,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt42727894_Ep_12.jpg",
             "description": "Nuovo episodio: Ep 12",
             "posterShape": "poster",
-            "rating": "7.61",
+            "rating": "7.62",
             "imdb_id": "tt42727894"
         },
         {
@@ -306,18 +316,8 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt41153966_Ep_11.jpg",
             "description": "Nuovo episodio: Ep 11",
             "posterShape": "poster",
-            "rating": "7.37",
+            "rating": "7.35",
             "imdb_id": "tt41153966"
-        },
-        {
-            "id": "tt9348716",
-            "type": "series",
-            "name": "Rilakkuma",
-            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt9348716_Ep_37.jpg",
-            "description": "Nuovo episodio: Ep 37",
-            "posterShape": "poster",
-            "rating": "6.08",
-            "imdb_id": "tt9348716"
         }
     ]
 }
