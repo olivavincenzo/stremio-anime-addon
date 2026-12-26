@@ -1,6 +1,16 @@
 {
     "metas": [
         {
+            "id": "tt9348716",
+            "type": "series",
+            "name": "Rilakkuma",
+            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt9348716_Ep_38.jpg",
+            "description": "Nuovo episodio: Ep 38",
+            "posterShape": "poster",
+            "rating": "6.16",
+            "imdb_id": "tt9348716"
+        },
+        {
             "id": "tt13196080",
             "type": "series",
             "name": "Tokyo Revengers: Santen Sensou-hen (ITA)",
@@ -17,7 +27,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt39394153_Ep_12.jpg",
             "description": "Nuovo episodio: Ep 12",
             "posterShape": "poster",
-            "rating": "8.12",
+            "rating": "8.13",
             "imdb_id": "tt39394153"
         },
         {
@@ -47,7 +57,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt0313042_Ep_9.jpg",
             "description": "Nuovo episodio: Ep 9",
             "posterShape": "poster",
-            "rating": "6.52",
+            "rating": "6.46",
             "imdb_id": "tt0313042"
         },
         {
@@ -57,7 +67,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt41054228_Ep_9.jpg",
             "description": "Nuovo episodio: Ep 9",
             "posterShape": "poster",
-            "rating": "6.43",
+            "rating": "6.45",
             "imdb_id": "tt41054228"
         },
         {
@@ -87,7 +97,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt32832433_Ep_2.jpg",
             "description": "Nuovo episodio: Ep 2",
             "posterShape": "poster",
-            "rating": "5.65",
+            "rating": "5.87",
             "imdb_id": "tt32832433"
         },
         {
@@ -107,7 +117,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt33334216_Ep_26.jpg",
             "description": "Nuovo episodio: Ep 26",
             "posterShape": "poster",
-            "rating": "7.19",
+            "rating": "7.18",
             "imdb_id": "tt33334216"
         },
         {
@@ -207,7 +217,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt13884052_Ep_12.jpg",
             "description": "Nuovo episodio: Ep 12",
             "posterShape": "poster",
-            "rating": "7.02",
+            "rating": "7.04",
             "imdb_id": "tt13884052"
         },
         {
@@ -227,7 +237,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt27524116_Ep_12.jpg",
             "description": "Nuovo episodio: Ep 12",
             "posterShape": "poster",
-            "rating": "7.42",
+            "rating": "7.43",
             "imdb_id": "tt27524116"
         },
         {
@@ -259,16 +269,6 @@
             "posterShape": "poster",
             "rating": "6.86",
             "imdb_id": "tt43650323"
-        },
-        {
-            "id": "tt39240299",
-            "type": "series",
-            "name": "Mahou Shoujo Ikusei Keikaku: Restart",
-            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt39240299_Ep_12.jpg",
-            "description": "Nuovo episodio: Ep 12",
-            "posterShape": "poster",
-            "rating": "6.07",
-            "imdb_id": "tt39240299"
         }
     ]
 }
