@@ -1,6 +1,36 @@
 {
     "metas": [
         {
+            "id": "tt44757191",
+            "type": "series",
+            "name": "Marronnier Oukoku no Shichinin no Kishi (ITA)",
+            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt44757191_Ep_12.jpg",
+            "description": "Nuovo episodio: Ep 12",
+            "posterShape": "poster",
+            "rating": "6.68",
+            "imdb_id": "tt44757191"
+        },
+        {
+            "id": "tt43691424",
+            "type": "series",
+            "name": "#Zombie Sagashitemasu",
+            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt43691424_Ep_12.jpg",
+            "description": "Nuovo episodio: Ep 12",
+            "posterShape": "poster",
+            "rating": "6.78",
+            "imdb_id": "tt43691424"
+        },
+        {
+            "id": "tt41153966",
+            "type": "series",
+            "name": "Shuiro no Kamen",
+            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt41153966_Ep_12.jpg",
+            "description": "Nuovo episodio: Ep 12",
+            "posterShape": "poster",
+            "rating": "7.36",
+            "imdb_id": "tt41153966"
+        },
+        {
             "id": "tt9348716",
             "type": "series",
             "name": "Rilakkuma",
@@ -27,7 +57,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt39394153_Ep_12.jpg",
             "description": "Nuovo episodio: Ep 12",
             "posterShape": "poster",
-            "rating": "8.13",
+            "rating": "8.14",
             "imdb_id": "tt39394153"
         },
         {
@@ -37,7 +67,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt26743760_Ep_10.jpg",
             "description": "Nuovo episodio: Ep 10",
             "posterShape": "poster",
-            "rating": "8.44",
+            "rating": "8.41",
             "imdb_id": "tt26743760"
         },
         {
@@ -47,7 +77,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt41295083_Ep_11.jpg",
             "description": "Nuovo episodio: Ep 11",
             "posterShape": "poster",
-            "rating": "6.62",
+            "rating": "6.65",
             "imdb_id": "tt41295083"
         },
         {
@@ -67,7 +97,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt41054228_Ep_9.jpg",
             "description": "Nuovo episodio: Ep 9",
             "posterShape": "poster",
-            "rating": "6.45",
+            "rating": "6.43",
             "imdb_id": "tt41054228"
         },
         {
@@ -87,7 +117,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt35233952_Ep_3.jpg",
             "description": "Nuovo episodio: Ep 3",
             "posterShape": "poster",
-            "rating": "6.52",
+            "rating": "6.43",
             "imdb_id": "tt35233952"
         },
         {
@@ -97,7 +127,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt32832433_Ep_2.jpg",
             "description": "Nuovo episodio: Ep 2",
             "posterShape": "poster",
-            "rating": "5.87",
+            "rating": "6.05",
             "imdb_id": "tt32832433"
         },
         {
@@ -107,7 +137,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt25531288_Ep_12.jpg",
             "description": "Nuovo episodio: Ep 12",
             "posterShape": "poster",
-            "rating": "6.70",
+            "rating": "6.71",
             "imdb_id": "tt25531288"
         },
         {
@@ -117,7 +147,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt33334216_Ep_26.jpg",
             "description": "Nuovo episodio: Ep 26",
             "posterShape": "poster",
-            "rating": "7.18",
+            "rating": "7.19",
             "imdb_id": "tt33334216"
         },
         {
@@ -137,7 +167,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt36836504_Ep_9.jpg",
             "description": "Nuovo episodio: Ep 9",
             "posterShape": "poster",
-            "rating": "6.71",
+            "rating": "6.70",
             "imdb_id": "tt36836504"
         },
         {
@@ -147,7 +177,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt28197251_Ep_9.jpg",
             "description": "Nuovo episodio: Ep 9",
             "posterShape": "poster",
-            "rating": "6.98",
+            "rating": "6.99",
             "imdb_id": "tt28197251"
         },
         {
@@ -167,7 +197,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt28313387_Ep_12.jpg",
             "description": "Nuovo episodio: Ep 12",
             "posterShape": "poster",
-            "rating": "7.50",
+            "rating": "7.51",
             "imdb_id": "tt28313387"
         },
         {
@@ -249,26 +279,6 @@
             "posterShape": "poster",
             "rating": "7.62",
             "imdb_id": "tt32344704"
-        },
-        {
-            "id": "tt43691408",
-            "type": "series",
-            "name": "Sekai Saikyou no Majo, Hajimemashita",
-            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt43691408_Ep_12.jpg",
-            "description": "Nuovo episodio: Ep 12",
-            "posterShape": "poster",
-            "rating": "7.28",
-            "imdb_id": "tt43691408"
-        },
-        {
-            "id": "tt43650323",
-            "type": "series",
-            "name": "Dark Summoner to Dekiteiru",
-            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt43650323_Ep_12.jpg",
-            "description": "Nuovo episodio: Ep 12",
-            "posterShape": "poster",
-            "rating": "6.86",
-            "imdb_id": "tt43650323"
         }
     ]
 }
