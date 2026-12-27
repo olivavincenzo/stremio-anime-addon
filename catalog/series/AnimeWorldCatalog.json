@@ -1,6 +1,36 @@
 {
     "metas": [
         {
+            "id": "tt32832433",
+            "type": "series",
+            "name": "Touhai: Ura Rate Mahjong Touhairoku",
+            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt32832433_Ep_4.jpg",
+            "description": "Nuovo episodio: Ep 4",
+            "posterShape": "poster",
+            "rating": "5.92",
+            "imdb_id": "tt32832433"
+        },
+        {
+            "id": "tt39395275",
+            "type": "series",
+            "name": "Dragon Ball Super: Beerus",
+            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt39395275_Ep_12.jpg",
+            "description": "Nuovo episodio: Ep 12",
+            "posterShape": "poster",
+            "rating": "8.02",
+            "imdb_id": "tt39395275"
+        },
+        {
+            "id": "tt35995459",
+            "type": "series",
+            "name": "Hotel Inhumans 2",
+            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt35995459_Ep_13.jpg",
+            "description": "Nuovo episodio: Ep 13",
+            "posterShape": "poster",
+            "rating": "6.02",
+            "imdb_id": "tt35995459"
+        },
+        {
             "id": "tt40548570",
             "type": "series",
             "name": "Onegai AiPri",
@@ -17,7 +47,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt43650265_Ep_12.jpg",
             "description": "Nuovo episodio: Ep 12",
             "posterShape": "poster",
-            "rating": "6.79",
+            "rating": "6.80",
             "imdb_id": "tt43650265"
         },
         {
@@ -27,7 +57,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt41298100_Ep_13.jpg",
             "description": "Nuovo episodio: Ep 13",
             "posterShape": "poster",
-            "rating": "7.55",
+            "rating": "7.53",
             "imdb_id": "tt41298100"
         },
         {
@@ -37,7 +67,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt50591156_Ep_7.jpg",
             "description": "Nuovo episodio: Ep 7",
             "posterShape": "poster",
-            "rating": "7.73",
+            "rating": "7.61",
             "imdb_id": "tt50591156"
         },
         {
@@ -47,7 +77,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt3105422_Ep_12.jpg",
             "description": "Nuovo episodio: Ep 12",
             "posterShape": "poster",
-            "rating": "7.97",
+            "rating": "8.00",
             "imdb_id": "tt3105422"
         },
         {
@@ -57,7 +87,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt0388629_Ep_960.jpg",
             "description": "Nuovo episodio: Ep 960",
             "posterShape": "poster",
-            "rating": "7.97",
+            "rating": "7.96",
             "imdb_id": "tt0388629"
         },
         {
@@ -67,7 +97,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt31131310_Ep_12.jpg",
             "description": "Nuovo episodio: Ep 12",
             "posterShape": "poster",
-            "rating": "7.74",
+            "rating": "7.75",
             "imdb_id": "tt31131310"
         },
         {
@@ -77,7 +107,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt32639706_Ep_12.jpg",
             "description": "Nuovo episodio: Ep 12",
             "posterShape": "poster",
-            "rating": "7.92",
+            "rating": "7.95",
             "imdb_id": "tt32639706"
         },
         {
@@ -87,7 +117,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt52995637_Ep_5.jpg",
             "description": "Nuovo episodio: Ep 5",
             "posterShape": "poster",
-            "rating": "5.93",
+            "rating": "5.96",
             "imdb_id": "tt52995637"
         },
         {
@@ -97,7 +127,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt0131479_Ep_1225.jpg",
             "description": "Nuovo episodio: Ep 1225",
             "posterShape": "poster",
-            "rating": "7.42",
+            "rating": "7.41",
             "imdb_id": "tt0131479"
         },
         {
@@ -107,7 +137,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt43650242_Ep_12.jpg",
             "description": "Nuovo episodio: Ep 12",
             "posterShape": "poster",
-            "rating": "7.89",
+            "rating": "7.88",
             "imdb_id": "tt43650242"
         },
         {
@@ -117,18 +147,8 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt16409202_Ep_12.jpg",
             "description": "Nuovo episodio: Ep 12",
             "posterShape": "poster",
-            "rating": "7.53",
+            "rating": "7.52",
             "imdb_id": "tt16409202"
-        },
-        {
-            "id": "tt32832433",
-            "type": "series",
-            "name": "Touhai: Ura Rate Mahjong Touhairoku",
-            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt32832433_Ep_3.jpg",
-            "description": "Nuovo episodio: Ep 3",
-            "posterShape": "poster",
-            "rating": "6.00",
-            "imdb_id": "tt32832433"
         },
         {
             "id": "tt37105192",
@@ -147,7 +167,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt48391033_Ep_12.jpg",
             "description": "Nuovo episodio: Ep 12",
             "posterShape": "poster",
-            "rating": "5.50",
+            "rating": "5.52",
             "imdb_id": "tt48391033"
         },
         {
@@ -177,7 +197,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt43691424_Ep_12.jpg",
             "description": "Nuovo episodio: Ep 12",
             "posterShape": "poster",
-            "rating": "6.74",
+            "rating": "6.73",
             "imdb_id": "tt43691424"
         },
         {
@@ -187,7 +207,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt41153966_Ep_12.jpg",
             "description": "Nuovo episodio: Ep 12",
             "posterShape": "poster",
-            "rating": "7.32",
+            "rating": "7.33",
             "imdb_id": "tt41153966"
         },
         {
@@ -207,7 +227,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt13196080_Ep_13.jpg",
             "description": "Nuovo episodio: Ep 13",
             "posterShape": "poster",
-            "rating": "7.89",
+            "rating": "7.88",
             "imdb_id": "tt13196080"
         },
         {
@@ -239,36 +259,6 @@
             "posterShape": "poster",
             "rating": "6.65",
             "imdb_id": "tt41295083"
-        },
-        {
-            "id": "tt0313042",
-            "type": "series",
-            "name": "mons' Crest (ITA)",
-            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt0313042_Ep_9.jpg",
-            "description": "Nuovo episodio: Ep 9",
-            "posterShape": "poster",
-            "rating": "6.49",
-            "imdb_id": "tt0313042"
-        },
-        {
-            "id": "tt41054228",
-            "type": "series",
-            "name": "Demons' Crest",
-            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt41054228_Ep_9.jpg",
-            "description": "Nuovo episodio: Ep 9",
-            "posterShape": "poster",
-            "rating": "6.47",
-            "imdb_id": "tt41054228"
-        },
-        {
-            "id": "tt37532599",
-            "type": "series",
-            "name": "Yoroi Shin Den Samurai Troopers (ITA)",
-            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt37532599_Ep_2.jpg",
-            "description": "Nuovo episodio: Ep 2",
-            "posterShape": "poster",
-            "rating": "6.79",
-            "imdb_id": "tt37532599"
         }
     ]
 }
