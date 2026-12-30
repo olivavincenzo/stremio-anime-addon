@@ -1,6 +1,16 @@
 {
     "metas": [
         {
+            "id": "tt5626028",
+            "type": "series",
+            "name": "Battle Spirits [Re] Zekkai No Ku",
+            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt5626028_Ep_12.jpg",
+            "description": "Nuovo episodio: Ep 12",
+            "posterShape": "poster",
+            "rating": "5.25",
+            "imdb_id": "tt5626028"
+        },
+        {
             "id": "tt0434665",
             "type": "series",
             "name": "Yi Nian Yong Heng: Wanjie Ji",
