@@ -1,13 +1,33 @@
 {
     "metas": [
         {
+            "id": "tt0388629",
+            "type": "series",
+            "name": "One Piece (ITA)",
+            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt0388629_Ep_962.jpg",
+            "description": "Nuovo episodio: Ep 962",
+            "posterShape": "poster",
+            "rating": "7.97",
+            "imdb_id": "tt0388629"
+        },
+        {
+            "id": "tt53629278",
+            "type": "series",
+            "name": "Xing Men",
+            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt53629278_Ep_1.jpg",
+            "description": "Nuovo episodio: Ep 1",
+            "posterShape": "poster",
+            "rating": "5.00",
+            "imdb_id": "tt53629278"
+        },
+        {
             "id": "tt32832433",
             "type": "series",
             "name": "Touhai: Ura Rate Mahjong Touhairoku",
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt32832433_Ep_5.jpg",
             "description": "Nuovo episodio: Ep 5",
             "posterShape": "poster",
-            "rating": "5.91",
+            "rating": "5.93",
             "imdb_id": "tt32832433"
         },
         {
@@ -17,7 +37,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt48276204_Ep_1.jpg",
             "description": "Nuovo episodio: Ep 1",
             "posterShape": "poster",
-            "rating": "7.91",
+            "rating": "7.75",
             "imdb_id": "tt48276204"
         },
         {
@@ -147,7 +167,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt39395275_Ep_12.jpg",
             "description": "Nuovo episodio: Ep 12",
             "posterShape": "poster",
-            "rating": "7.97",
+            "rating": "7.98",
             "imdb_id": "tt39395275"
         },
         {
@@ -197,7 +217,7 @@
             "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt50591156_Ep_7.jpg",
             "description": "Nuovo episodio: Ep 7",
             "posterShape": "poster",
-            "rating": "7.39",
+            "rating": "7.45",
             "imdb_id": "tt50591156"
         },
         {
@@ -209,16 +229,6 @@
             "posterShape": "poster",
             "rating": "8.04",
             "imdb_id": "tt3105422"
-        },
-        {
-            "id": "tt0388629",
-            "type": "series",
-            "name": "One Piece (ITA)",
-            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt0388629_Ep_960.jpg",
-            "description": "Nuovo episodio: Ep 960",
-            "posterShape": "poster",
-            "rating": "7.97",
-            "imdb_id": "tt0388629"
         },
         {
             "id": "tt31131310",
@@ -249,36 +259,6 @@
             "posterShape": "poster",
             "rating": "5.94",
             "imdb_id": "tt52995637"
-        },
-        {
-            "id": "tt0131479",
-            "type": "series",
-            "name": "Case Closed (AG)",
-            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt0131479_Ep_1225.jpg",
-            "description": "Nuovo episodio: Ep 1225",
-            "posterShape": "poster",
-            "rating": "7.37",
-            "imdb_id": "tt0131479"
-        },
-        {
-            "id": "tt43650242",
-            "type": "series",
-            "name": "Seitokai ni mo Ana wa Aru!",
-            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt43650242_Ep_12.jpg",
-            "description": "Nuovo episodio: Ep 12",
-            "posterShape": "poster",
-            "rating": "7.93",
-            "imdb_id": "tt43650242"
-        },
-        {
-            "id": "tt16409202",
-            "type": "series",
-            "name": "Da Wang Rao Ming 3",
-            "poster": "https://raw.githubusercontent.com/olivavincenzo/stremio-anime-addon/refs/heads/main/catalog/images/tt16409202_Ep_12.jpg",
-            "description": "Nuovo episodio: Ep 12",
-            "posterShape": "poster",
-            "rating": "7.52",
-            "imdb_id": "tt16409202"
         }
     ]
 }
